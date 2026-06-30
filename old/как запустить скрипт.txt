@@ -1,0 +1,3 @@
+cd C:\Users\Irina\Desktop\bot\Drenas26\domain_bot
+.\venv\Scripts\activate
+python bot.py

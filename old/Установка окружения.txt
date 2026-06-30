@@ -1,0 +1,10 @@
+cd C:\Users\Irina\Desktop\bot\Drenas26\domain_bot
+python --version
+
+Remove-Item -Recurse -Force .\venv
+python -m venv venv
+.\venv\Scripts\activate
+pip install httpx
+pip install requests beautifulsoup4 trafilatura python-dotenv python-telegram-bot openai lxml_html_clean
+pip list
+python bot.py
